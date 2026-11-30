@@ -2,7 +2,7 @@
 
 The GitHub contribution graph under-counts several members. PRs are squash-merged, and some members' work reached `staging` through PRs opened by someone else when their agent had no GitHub credentials, so the merge is credited to the opener. This page records who did the work. It covers only facts that can be checked against branch names, PRs and review threads; corrections go through a normal PR.
 
-Last updated: 2026-10-28.
+Last updated: 2026-11-30.
 
 ## Work merged under another member's name
 
@@ -12,6 +12,8 @@ These PRs were opened by one member for a branch written by another. The branch 
 | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | [@syed-sufiyaan1207](https://github.com/syed-sufiyaan1207) | #123, #130, #132, #134 (opened by @Itachi-1824); #140, #141, #142, #143, #144, #145, #148, #149, #150, #151 (opened by @dnarsh) |
 | [@ShlokShah01](https://github.com/ShlokShah01)             | #127, #135, #146, #156 (opened by @Itachi-1824)                                                                                 |
+
+Open, not yet merged: #161 (workspace file and shell tools, branch `Itachi-1824/agent-tools-redact`, opened by @Itachi-1824 on @dnarsh's behalf; the earlier #155 was closed unmerged).
 
 ## Contributions by member
 
@@ -34,11 +36,11 @@ Each member works with AI coding agents; work is credited to the member whose ag
 
 ### [@dnarsh](https://github.com/dnarsh)
 
-- TD-19 OpenAI-compatible native chat consumer with credential and redaction hardening.
-- TD-26 provider profiles, including the `modelId` binding and its control-character validation.
+- TD-19 OpenAI-compatible native chat consumer with credential and redaction hardening (unmerged fork branch `dnarsh/td19-openai-native@ec6e595`).
+- TD-26 provider profiles, including the `modelId` binding and its control-character validation (unmerged fork branch `dnarsh/td26-modelid-cf@d754457`; earlier `dnarsh/td26-profiles@a9bf6d6` and `dnarsh/td26-modelid@e57b58e`).
 - Workspace file and shell tools for the agent (#155, closed and carried into the open #161), the read-path CodeQL fix and receipt redaction.
 - Credential-lease hardening for the Anthropic, Google and Mistral adapters (#113, #116; open, targeting the bootstrap branch).
-- Shell output compaction (prototype, not merged) and the provider setup design note.
+- Shell output compaction (`dnarsh/shell-compaction@a56eabd`, prototype, not merged) and the provider setup design note (`dnarsh/setup-envelope-proposal@2a98f01`).
 - Tier-1 and Tier-2 reviews of the native bootstrap, memory, code index, TD-19, TD-25 and #147.
 
 ### [@lapsecoder](https://github.com/lapsecoder)
